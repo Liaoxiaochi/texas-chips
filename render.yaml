@@ -1,0 +1,16 @@
+# Render.com 一键部署蓝图（免费、含 HTTPS、支持 WebSocket）
+# 选 Frankfurt 区域（离英国最近，免费可用）
+services:
+  - type: web
+    name: texas-chips
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install --include=dev && npm run build:cloud
+    startCommand: npm run start:cloud
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PUBLIC_DIR
+        value: ./client/dist

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.vscode/
+.env
+client/dist/
+bin/
+build-portable/app/node.exe
+build-portable/app/cloudflared.exe
+build-portable/德州筹码.exe
+
